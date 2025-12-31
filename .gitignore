@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtualenv / env
+.env
+.venv/
+venv/
+ENV/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Common large media outputs (do not ignore raw source data unless you want to)
+# Ignore the CROPPED output folder created during processing
+DATA/RAW VIDEOS
+
+# Temporary ffmpeg files
+*.mkv.tmp
+
+# macOS Spotlight
+.metadata_never_index
+
+# Optional: ignore local notebooks checkpoints and outputs
+.ipynb_checkpoints/
+
+# Keep the metadata CSV and WORDS folder tracked by default. If you want to ignore them,
+# uncomment the following lines:
+# DATA/RAW VIDEOS/WORDS/
+# DATA/RAW VIDEOS/WORDS/metadata.csv
